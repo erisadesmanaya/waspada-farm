@@ -1,0 +1,9 @@
+.wf-account { max-width: 440px; margin-inline: auto; }
+.wf-account input:not([type=checkbox]) { display: block; width: 100%; }
+.wf-account button { width: 100%; }
+.wf-switch { margin-top: 1rem; }
+.wf-account { margin-block: clamp(1rem, 5vh, 3rem); padding: clamp(1.2rem, 4vw, 2rem); }
+.wf-account h1 { letter-spacing: -.035em; line-height: 1.16; }
+.wf-account label { font-weight: 650; }
+.wf-account .wf-remember { display: flex; align-items: center; gap: .5rem; }
+.wf-account button { margin-top: 1rem; }
